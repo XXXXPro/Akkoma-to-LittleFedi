@@ -1,5 +1,7 @@
 # Akkoma → littleFedi database converter
 
+**Note** : this code is entirely written by AI and tested only on Akkoma 3.10.
+
 **Source:** Akkoma `v3.10.4`, tag commit `0af8e93135a49fcdd0051d99512324036b8e620a`, on PostgreSQL. **Target:** littleFedi `26.11.16`, the release served by `/downloads/latest.tar.gz` when checked on 24 November 2026. Target can be SQLite or PostgreSQL. Do not assume later schema versions are compatible.
 
 ## Run on a staging copy first
